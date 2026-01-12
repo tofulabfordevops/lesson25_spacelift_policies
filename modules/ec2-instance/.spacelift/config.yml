@@ -1,0 +1,10 @@
+version: 1
+
+module:
+
+  name: s3-bucket
+
+  terraform_version: 1.5.0
+
+  module_version: 1.0.0  # Update this number every time you want a new release Versiveron
+ 
